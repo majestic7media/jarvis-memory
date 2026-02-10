@@ -335,6 +335,20 @@ DATE=$(date +%d%m%Y); cp /root/.openclaw/openclaw.json /root/.openclaw/openclaw.
 
 *(What Rob is working on — add as discovered)*
 
+### 2026-02-10 — Git Repository Initialized
+- ✅ Git repo initialized at `/root/.openclaw/workspace`
+- ✅ Initial commit: `d1357c5` — "Initial commit: workspace setup with skills, memory, config"
+- ✅ 77 files, 10,822 insertions committed
+- ✅ Status: clean working tree
+- **Qdrant stored:** Git setup details (ID: `1d35af8e-76ec-4ea0-952d-6e2c3555ebf7`)
+
+### 2026-02-10 — Sub-Agent Setup (Option B)
+- ✅ Configured sub-agent defaults in `openclaw.json`
+- ✅ Model: `qwen3:30b-a3b-instruct-2507-q8_0` at 10.0.0.10:11434 (via `ollama-remote` provider)
+- ✅ Max concurrent: 2
+- ✅ Tool restrictions: deny write, edit, apply_patch, browser, cron
+- ✅ Purpose: Offload background tasks to .10 GPU
+
 ---
 
-*Last updated: 2026-02-10*
+*Last updated: 2026-02-10
