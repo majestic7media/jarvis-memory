@@ -1,0 +1,6 @@
+{
+  "api_key": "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",
+  "base_url": "https://api.perplexity.ai",
+  "default_model": "sonar",
+  "default_max_tokens": 1000
+}
